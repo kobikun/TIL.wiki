@@ -16,6 +16,8 @@
 - 비지도 학습모델에서 얻은 q-Q 유사도와 수집한 QA pairs들로부터 q-A 연관도를 조합하는 방법을 제안
 - q-Q간의 어휘적 차이가 있다고 해도 BERT가 q-A 관련도를 입증하고. 두 모델을 조합하면서, 강건하고 높은 성능의 검색 시스템을 얻을수 있음
 
+![model](https://cdn-ak.f.st-hatena.com/images/fotolife/H/Hironsan/20191004/20191004074354.png)
+
 - q-Q similarity : TSUBAKI
 	- TSUBAKI : 비지도 검색 엔진, OKAPI BM25 기반
 	- 문장의 의존 구조, 단어를 검색에 사용
@@ -34,6 +36,8 @@
 	- 3. 나머지들에 대해서는 Similarity( q,Q)*t + Relevance(q,A) ( t는 hyper-parameter) 로 정렬 
 	- 4. 질의가 길어지면 TSUBAKI 점수가 높아지게 됨, 그래서 아래 수로 그 점수를 나눠줌
 	-    Count(ContentWords)\*k1 + Count(DependencyRelations)\*k2
+
+![evaluation](https://cdn-ak.f.st-hatena.com/images/fotolife/H/Hironsan/20191004/20191004080908.png)
 
 ## Link
 - https://hironsan.hatenablog.com/entry/faq-retrieval-using-query-question-similarity-and-bert-based-query-answer-relevance
