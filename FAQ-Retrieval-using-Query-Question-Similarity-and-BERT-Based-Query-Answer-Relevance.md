@@ -1,4 +1,3 @@
-# FAQ Retrieval using Query-Question Similarity and BERT-Based Query-Answer Relevance
 
 ## abstract
 * 일반적인 접근 방식 : 학습에 대해서 레이블 데이터를 구축하여 사용함 --> 비용 소요
