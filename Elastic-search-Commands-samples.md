@@ -1,6 +1,13 @@
 # Elastic Samples
+
 * nori analize 사용
-* + dense vector
+* dense vector : this feature is supported at 7.6.1 version.
+
+## Docker pull
+
+```
+docker pull docker.elastic.co/elasticsearch/elasticsearch:7.6.1
+```
 
 ## Delete Index
 
