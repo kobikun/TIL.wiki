@@ -124,3 +124,5 @@ curl -X GET "localhost:9200/my_index/_search?pretty" -H 'Content-Type: applicati
 '
 ```
 
+## Reference
+* https://www.elastic.co/blog/text-similarity-search-with-vectors-in-elasticsearch
